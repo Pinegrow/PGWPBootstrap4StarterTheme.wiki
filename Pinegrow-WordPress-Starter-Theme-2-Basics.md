@@ -59,22 +59,17 @@ Note: This behavior may of course be modified or altered by you in the future.
 
     - **Menu**: Create or Select a primary menu for your website.
     - **Widgets**: Populate your sidebars with widgets.
-        - Hero Slider: Place two or more widgets here and they will slide! (using Bootstrap and other custom HTML markup through the Custom HTML widget is a good solution)
-        - Hero Canvas: Full size canvas hero area. (using Bootstrap and other custom HTML markup through the Custom HTML widget is a good solution)
-        - Top Full: Full top widget with dynamic grid. 
-        - Right Sidebar: Right Sidebar widget area. 
-        - Left Sidebar: Left Sidebar widget area.
-        - Bottom Full: Full bottom widget with dynamic grid.
-
-    Pro-Tip: Selective display (i.e. precisely select the pages or templates where a widget will appear) is possible via the use of the Widget Logic plugin. This is a very effective way to customize your site.
-
+        - **Hero Slider**: Place two or more widgets here and they will slide! (using Bootstrap and other custom HTML markup through the Custom HTML widget is a good solution)
+        - **Hero Canvas**: Full size canvas hero area. (using Bootstrap and other custom HTML markup through the Custom HTML widget is a good solution)
+        - **Top Full**: Full top widget with dynamic grid. 
+        - **Right Sidebar**: Right Sidebar widget area. 
+        - **Left Sidebar**: Left Sidebar widget area.
+        - **Bottom Full**: Full bottom widget with dynamic grid.    
     - **Homepage Settings**: Choose what’s displayed on the homepage of your site. (leave the default settings for the moment)
     - **WooCommerce**: Misc WooCommerce settings. (Read WooCommerce documentation)
     - **Additional CSS**: You can add your own CSS code here to customize the appearance and layout of your site. Of course, the best solution is to define all the rules from Pinegrow, directly in your theme files.
 
-
-
-
+    > Pro-Tip: Selective display (i.e. precisely select the pages or templates where a widget will appear) is possible via the use of the Widget Logic plugin. This is a very effective way to customize your site.
 
 
 
