@@ -25,7 +25,7 @@ If this is the first time you try the ST2, before taking any further action, we 
     WooCommerce is a free eCommerce plugin that allows you to sell anything, beautifully. Built to integrate seamlessly with WordPress, WooCommerce is the world’s favorite eCommerce solution that gives both store owners and developers complete control.
 
 - Install the [Widget Logic plugin](https://wordpress.org/plugins/widget-logic/).(Plugins>Add New>) 
-    This plugin gives every widget an extra control field called “Widget logic” that lets you control the pages that the widget will appear on. The text field lets you use WP’s Conditional Tags, or any general PHP code.
+    This plugin gives every widget an extra control field called “Widget logic” that lets you control the pages that the widget will appear on. The text field lets you use [WP's conditional Tags](https://codex.wordpress.org/Conditional_Tags), or any general PHP code.
 
 - Install the [Contact Form 7 plugin](https://wordpress.org/plugins/contact-form-7/) .(Plugins>Add New>)
     Contact Form 7 can manage multiple contact forms, plus you can customize the form and the mail contents flexibly with simple markup. The form supports Ajax-powered submitting, CAPTCHA, Akismet spam filtering and so on.
@@ -47,7 +47,7 @@ Now that your local WordPress instance is installed and properly configured, it'
 It is now time to configure and test the ST2 to fully understand the default behavior.
 Note: This behavior may of course be modified or altered by you in the future.
 
-- From the local WordPress instance, activate the ST2. (Appearance>Themes>Activate button)
+- From the Dashboard of the local WordPress instance, activate the ST2. (Appearance>Themes>Activate button)
 - Click on the Customize button so you can start to play with some cool settings:
 
     - **ST2 Theme Settings**: Select if you want a sidebar on the right or the left (not both currently)
