@@ -1,1 +1,1 @@
-Welcome to the PGWPBootstrap4StarterTheme wiki!
+## Pinegrow WordPress Starter Theme 2 Basics
