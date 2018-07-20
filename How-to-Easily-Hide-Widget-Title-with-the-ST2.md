@@ -1,0 +1,8 @@
+Hiding Widget titles can be useful if you plan to use more than one Custom HTML widgets on the same sidebar and set conditional display with the [Widget Logic plugin](https://wordpress.org/plugins/widget-logic/).
+
+Instead of viewing only "Custom HTML", you can set specific titles which will remain invisible on the front-end.
+
+Just enter the title with a **!** before the title and it's done.
+
+For example, if you plan to use the Hero slider at different location with different content, you can add titles like:
+!Homepage Slider slide 01, !Homepage Slider slide 02 and so on to your widgets.
