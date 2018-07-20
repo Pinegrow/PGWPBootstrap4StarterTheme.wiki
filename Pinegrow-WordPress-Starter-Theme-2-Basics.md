@@ -21,7 +21,7 @@ If this is the first time you try the ST2, before taking any further action, we 
     - Settings -> Discussion: enable Break comments into pages, and set 5 comments per page. This setting will facilitate testing of Theme paginating link markup/styling.
     - Settings -> Permalinks: ensure that a non-default permalink setting is selected, e.g. "Month and name". This setting will facilitate stepping through the Theme Unit Tests.
 
-- Install & configure the [WooCommerce plugin](https://wordpress.org/plugins/woocommerce/) (Plugins>Add New>) + import the dummy content.
+- Install & configure the [WooCommerce plugin](https://wordpress.org/plugins/woocommerce/) (Plugins>Add New>) + [import the dummy content](https://docs.woocommerce.com/document/importing-woocommerce-sample-data/).
     WooCommerce is a free eCommerce plugin that allows you to sell anything, beautifully. Built to integrate seamlessly with WordPress, WooCommerce is the world’s favorite eCommerce solution that gives both store owners and developers complete control.
 
 - Install the [Widget Logic plugin](https://wordpress.org/plugins/widget-logic/).(Plugins>Add New>) 
