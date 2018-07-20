@@ -4,5 +4,7 @@ Instead of viewing only "Custom HTML", you can set specific titles which will re
 
 Just enter the title with a **!** before the title and it's done.
 
+![Hide Widget Title](https://st2demo.pinegrow.com/wp-content/uploads/2018/07/widget_titles.jpg)
+
 For example, if you plan to use the Hero slider at different location with different content, you can add titles like:
 !Homepage Slider slide 01, !Homepage Slider slide 02 and so on to your widgets.
