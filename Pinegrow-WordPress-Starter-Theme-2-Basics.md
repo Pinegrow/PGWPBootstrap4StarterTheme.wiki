@@ -35,11 +35,11 @@ If this is the first time you try the ST2, before taking any further action, we 
 Now that your local WordPress instance is installed and properly configured, it's time to take a look at the ST2.
 
 - Download or Fork the project from [Github](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme).
-- Open the project in Pinegrow PRO/WP.
+- Open the project in [Pinegrow PRO/WP](https://pinegrow.com/).
 - From the project view, you can already open the different HTML templates to take a look at the content.
 - From the project view, load **index.html**.
 - From the WordPress site action (available from the top node of the document) change the **Theme folder** and the **Preview Page Url** to fit your own settings.(you can even define user variables from Pinegrow settings).
-- **IMPORTANT** Don't change the theme name and theme slug for the moment.
+> **IMPORTANT** Don't change the theme name and theme slug yet. This part will be evocated later.
 - Save the document, Pinegrow will ask you to export the theme to your theme folder, just proceed.(WordPress menu > Export Theme)
 
 
