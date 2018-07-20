@@ -4,5 +4,6 @@
 - [Discover the ST2 page templates](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/Discover-the-ST2-page-templates)
 - [How to use SASS to customize Bootstrap 4 within the ST2](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/How-to-use-SASS-to-customize-Bootstrap-4-within-the-ST2)
 - [How to Easily Hide Widget Title with the ST2](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/How-to-Easily-Hide-Widget-Title-with-the-ST2)
+- more coming soon ...
 
 
