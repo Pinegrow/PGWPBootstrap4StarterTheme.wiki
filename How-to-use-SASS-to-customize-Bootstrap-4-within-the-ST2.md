@@ -1,8 +1,8 @@
-Customizing Bootstrap is normally a bit complicated because it requires setting up the SASS compilation environment, installing Bootstrap SASS sources and creating a file structure for your custom theme.
+The Pinegrow WordPress Starter Theme 2 (ST2) come with the Bootstrap 4 default design and layout but it can be fully customized to fit your needs and likings.
 
-But with Pinegrow it’s very simple.
+Theme Customizing Bootstrap is normally a bit complicated because it requires setting up the SASS compilation environment, installing Bootstrap SASS sources and creating a file structure for your custom theme.
 
-The WordPress Starter Theme 2 is pre-configured for Bootstrap 4 customization. (custom.scss is already included)
+But thanks to Pinegrow unique feature, it’s very simple and the ST2 is already pre-configured for Bootstrap 4 customization. (custom.scss is already included)
 
 Please follow our documentation to learn more about the process: [https://pinegrow.com/docs/bootstrap-visual-editor/customize-bootstrap-4-themes/](https://pinegrow.com/docs/bootstrap-visual-editor/customize-bootstrap-4-themes/)
 
