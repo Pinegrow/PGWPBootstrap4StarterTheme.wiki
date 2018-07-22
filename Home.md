@@ -1,5 +1,9 @@
 # Pinegrow WordPress Starter Theme 2 documentation
 
+Although we recommend that you start with the default settings before embarking on more complex developments, the use of the ST2 is absolutely not fixed to its basic layout and WordPress actions which are integrated by default. 
+
+We invite you to transform the layout of the default templates, add new ones, add or modify WordPress action settings, customize CSS styles, add or remove snippets from custom.php files and more in order to create a theme that perfectly matches your expectations.
+
 - [Pinegrow WordPress Starter Theme 2 Basics](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/Pinegrow-WordPress-Starter-Theme-2-Basics)
 - [Discover the ST2 page templates](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/Discover-the-ST2-page-templates)
 - [How to use SASS to customize Bootstrap 4 within the ST2](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/How-to-use-SASS-to-customize-Bootstrap-4-within-the-ST2)
