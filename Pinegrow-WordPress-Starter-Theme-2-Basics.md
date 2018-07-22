@@ -36,7 +36,7 @@ Now that your local WordPress instance is installed and properly configured, it'
 
 - Download or Fork the project from [Github](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme).
 - Open the project in [Pinegrow PRO/WP](https://pinegrow.com/).
-- From the project view, you can already open the different HTML templates to take a look at the content.
+- From the project view, you can already open the different HTML templates to take a look at the content. You will learn a LOT by studying the content of the templates.
 - From the project view, load **index.html**.
 - From the WordPress site action (available from the top node of the document) change the **Theme folder** and the **Preview Page Url** to fit your own settings.(you can even define user variables from Pinegrow settings).
 > **IMPORTANT** Don't change the theme name and theme slug yet. This part will be evocated later.
