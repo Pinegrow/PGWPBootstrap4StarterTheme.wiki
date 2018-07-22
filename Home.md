@@ -9,6 +9,8 @@ We invite you to transform the layout of the default templates, add new ones, ad
 - [How to use SASS to customize Bootstrap 4 within the ST2](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/How-to-use-SASS-to-customize-Bootstrap-4-within-the-ST2)
 - [How to Easily Hide Widget Title with the ST2](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/How-to-Easily-Hide-Widget-Title-with-the-ST2)
 - [How-to add code snippets to the ST2 functions.php?](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/How-to-add-code-snippets-to-the-ST2-functions.php%3F)
-- more coming soon ...
+- WooCommerce Integration
+- Contact Form 7 integration
+- More to come soon.
 
 
