@@ -1,6 +1,6 @@
-[Pinegrow WordPress Starter Theme 2 Basics](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/Pinegrow-WordPress-Starter-Theme-2-Basics)
+- [Pinegrow WordPress Starter Theme 2 Basics](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/Pinegrow-WordPress-Starter-Theme-2-Basics)
 
-[Discover the ST2 page templates](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/Discover-the-ST2-page-templates)
+- [Discover the ST2 page templates](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/Discover-the-ST2-page-templates)
 
 [How-to use SASS to customize Bootstrap 4 within the ST2](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/How-to-use-SASS-to-customize-Bootstrap-4-within-the-ST2)
 
