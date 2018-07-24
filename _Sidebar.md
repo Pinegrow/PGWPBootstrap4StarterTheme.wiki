@@ -1,3 +1,5 @@
+Home
+
 [Pinegrow WordPress Starter Theme 2 Basics](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/Pinegrow-WordPress-Starter-Theme-2-Basics)
 
 [Discover the ST2 page templates](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/Discover-the-ST2-page-templates)
@@ -10,7 +12,7 @@
 
 [WooCommerce integration details](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/WooCommerce-Integration-details)
 
-Contact Form 7 integration details
+[Contact Form 7 integration details](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/Contact-Form-7-integration-details)
 
 Why and How-to customize the Theme Text Domain (theme slug)
 
