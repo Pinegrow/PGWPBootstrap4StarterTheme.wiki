@@ -2,7 +2,7 @@ WooCommerce integration is based on the [official WooCommerce documentation](htt
 
 The ST2 make use of the **woocommerce_content()** inside a dedicated **woocommerce.html** template (which is exported as woocommerce.php) and a customized version of the WooCommerce templates parts (that uses bootstrap 4 styles) directly forked from the [Understrap project](https://github.com/understrap/understrap/tree/master/woocommerce).
 
-**IMPORTANT**: While an easy catch-all solution, it does have a drawback in that this template is used for all WooCommerce taxonomies (product categories, etc.) and post types (product archives, single product pages) and **allowing the use of Hooks is high in the ST2 roadmap**.
+**IMPORTANT**: While an easy catch-all solution, it does have a drawback in that this template is used for all WooCommerce taxonomies (product categories, etc.) and post types (product archives, single product pages) and **using Hooks is high in the ST2 roadmap**.
 
 ## How-to tweak WooCommerce?
 The specific (and Bootstrap customized) WooCommerce templates parts are available from the woocommerce folder.
