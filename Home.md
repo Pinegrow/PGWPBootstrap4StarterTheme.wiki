@@ -22,6 +22,7 @@ We invite you to **transform the layout** of the default templates, **add new on
 - WooCommerce Integration details
 - Contact Form 7 integration details
 - Why and How-to customize the Theme Text Domain (theme slug)
+- Understanding how to create/edit WordPress template parts
 - More to come soon.
 
 
