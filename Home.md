@@ -20,7 +20,7 @@ We invite you to **transform the layout** of the default templates, **add new on
 - [How-to Easily Hide Widget Title with the ST2](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/How-to-Easily-Hide-Widget-Title-with-the-ST2)
 - [How-to add code snippets to the ST2 functions.php?](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/How-to-add-code-snippets-to-the-ST2-functions.php%3F)
 - [WooCommerce integration details](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/WooCommerce-Integration-details)
-- Contact Form 7 integration details
+- [Contact Form 7 integration details](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/Contact-Form-7-integration-details)
 - Why and How-to customize the Theme Text Domain (theme slug)
 - Understanding how to create/edit WordPress template parts
 - More to come soon.
