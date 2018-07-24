@@ -6,4 +6,4 @@ You can edit the styles from bootstrap_theme>theme>**_contact-form7.scss**
 
 This feature is directly forked from the [UnderStrap project](https://github.com/understrap/understrap/tree/master/sass/theme).
 
-Contact Form 7 documentation is available [HERE](https://contactform7.com/)
+Contact Form 7 download and documentation is available [HERE](https://contactform7.com/)
