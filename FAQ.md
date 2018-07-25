@@ -38,3 +38,10 @@ In the following screenshot, the left sidebar is not visible because the status 
 
 The WordPress Starter Theme is distributed under the terms of the [GNU GPL version 2](http://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html) so the answer is a **big YES**, as long as you follow the [GNU GPL version 2 license terms](http://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html).
 
+## Do you offer some kind of support?
+
+The ST2 being a free software, we’re unable to provide extensive support or step by step / custom instructions / guides about HTML and CSS, Bootstrap & and extended custom functionalities related to WordPress.
+
+However, we take good note of all the questions/use case we receive at our [Support Email](https://pinegrow.com/contact-us/) and depending on the frequency of similar requests, we may publish specific tutorials on the project Wiki in the near future.
+
+
