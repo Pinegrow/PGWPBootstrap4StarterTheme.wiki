@@ -36,7 +36,7 @@ In the following screenshot, the left sidebar is not visible because the status 
 
 ## Can I sell a theme created with the ST2?
 
-The WordPress Starter Theme **2** is distributed under the terms of the [GNU GPL version 2](http://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html) so the answer is a **big YES**, as long as you follow the [GNU GPL version 2 license terms](http://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html).
+The WordPress Starter Theme **2** is distributed under the terms of the [GNU GPL version 2](http://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html) so the answer is a **big YES**, as long as you follow the GNU GPL version 2 [license terms](http://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html).
 
 ## Do you offer some kind of support?
 
