@@ -2,7 +2,12 @@
 
 No. The WordPress Starter Theme 2 is not an update of the previous version (1.2) but a totally new version.
 
-By essence, if you work with the ST2, any customized project created with version 1 or 2 is a totally unique project by itself (default templates can be highly modified, new templates can be added and a lot more tweaks can be done ....) and proceeding to an upgrade would kill most of your changes.
+By essence, if you work with our Starter Themes, any customized project (created with version 1 or 2) is a totally unique project by itself and the result is not the Starter Theme anymore: 
+* Default templates can be highly modified
+* New templates can be added
+* And a lot more tweaks can be done to fit your needs and likings
+
+So proceeding to an upgrade would kill most of your changes.
 
 However, for parts that are not meant to be customized when you design a new theme (like the Bootstrap source files), it is still possible to proceed to a selective fork of some very specific elements - when they are updated on the main project -.
 
