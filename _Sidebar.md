@@ -6,6 +6,8 @@
 
 [How-to use SASS to customize Bootstrap 4 within the ST2](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/How-to-use-SASS-to-customize-Bootstrap-4-within-the-ST2)
 
+[How to add CSS styles to customize the ST2?](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/How-to-add-CSS-styles-to-customize-the-ST2)
+
 [How-to Easily Hide Widget Title with the ST2](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/How-to-Easily-Hide-Widget-Title-with-the-ST2)
 
 [How-to add code snippets to the ST2 functions.php?](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/How-to-add-code-snippets-to-the-ST2-functions.php%3F)
