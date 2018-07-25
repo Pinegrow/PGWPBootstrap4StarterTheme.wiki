@@ -1,5 +1,7 @@
 # Pinegrow WordPress Starter Theme 2 documentation
 
+![Starter Theme 2](https://st2demo.pinegrow.com/wp-content/uploads/2018/07/screenshot.png)
+
 ## Preliminaries
 
 The WordPress Starter Theme 2 is a foundation/framework for quickly developing your own custom themes. 
