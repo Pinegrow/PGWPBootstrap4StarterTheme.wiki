@@ -14,7 +14,7 @@
 
 [Contact Form 7 integration details](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/Contact-Form-7-integration-details)
 
-[https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/How-to-translate-the-ST2%3F](Why and How-To customize the Theme Text Domain)
+[Why and How-To customize the Theme Text Domain?](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/How-to-translate-the-ST2%3F)
 
 Understanding how to create/edit WordPress template parts
 
