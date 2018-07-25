@@ -1,4 +1,6 @@
-The theme TEXT DOMAIN is a very important part of a successful localization of your theme and Pinegrow handle most of the job when you export your theme BUT because the ST2 also contain extra PHP templates, you will have to manually tweak a few files to make your theme fully conform and guidelines compliant.
+The theme TEXT DOMAIN is a very important part of the successful localization of your theme and Pinegrow handle most of the job when you export your theme.
+
+BUT because the ST2 also contain extra PHP templates, you will have to **manually tweak a few files** to make your theme fully conform and guidelines compliant.
 
 This is done from your favorite code editor by doing a search on the **'st2'** string (this is the current **slug** of the ST2) then replace it with your own Text Domain.(the **slug** you have chosen for your theme from the WordPress Site settings)
 
