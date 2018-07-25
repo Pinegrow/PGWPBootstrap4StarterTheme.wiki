@@ -34,3 +34,7 @@ In the following screenshot, the left sidebar is not visible because the status 
 
 [![Some parts are not visible in the HTML templates](https://st2demo.pinegrow.com/wp-content/uploads/2018/07/FAQ_parts_not_visible_in_HTML_template.jpg)](https://st2demo.pinegrow.com/wp-content/uploads/2018/07/FAQ_parts_not_visible_in_HTML_template.jpg)
 
+## Can I sell a theme created with the ST2?
+
+The WordPress Starter Theme is distributed under the terms of the [GNU GPL version 2](http://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html) so the answer is a **big YES**, as long as you follow the [GNU GPL version 2 license terms](http://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html).
+
