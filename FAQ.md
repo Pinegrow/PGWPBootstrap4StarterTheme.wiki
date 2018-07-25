@@ -23,7 +23,7 @@ This is mainly for "design" reasons.
 
 Because you design templates for the WordPress CMS, quite often, what's on screen will depend on the user choice but still, you have to take care of all the cases. For example, if you offer the choice to display or not a specific element through the use of the WordPress customizer, you have to take care of both situations. (visible or not).
 
-To prevent the visual chaos in your HTML templates, the **Hide in Pinegrow** action is very useful so you can display the most common case and hide the optional choices.
+Because Pinegrow is a visual design tool, to prevent the chaos in your HTML templates, the **Hide in Pinegrow** action is very useful so you can display the most common case and hide the optional choices.
 
 In the following screenshot, the left sidebar is not visible because the status **Hide in Pinegrow** is set.
 
