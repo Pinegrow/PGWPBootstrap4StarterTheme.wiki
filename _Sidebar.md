@@ -22,4 +22,6 @@
 
 [How-To translate the ST2?](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/How-to-translate-the-ST2%3F)
 
+[FAQ](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/FAQ)
+
 More to come soon.
