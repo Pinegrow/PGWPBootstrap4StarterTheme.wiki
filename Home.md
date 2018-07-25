@@ -33,6 +33,7 @@ We invite you to **transform the layout** of the default templates, **add new on
 - [Why and How-To customize the Theme Text Domain?](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/Why-and-How-to-customize-the-Theme-Text-Domain)
 - [Editing WordPress template parts](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/Editing-WordPress-template-parts)
 - [How-To translate the ST2?](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/How-to-translate-the-ST2%3F)
+- [FAQ](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/FAQ)
 - More to come soon.
 
 
