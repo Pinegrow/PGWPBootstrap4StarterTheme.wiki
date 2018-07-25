@@ -8,4 +8,6 @@ But thanks to Pinegrow unique feature, it’s very simple and the ST2 is already
 
 Please follow our documentation to learn more about the process: [https://pinegrow.com/docs/bootstrap-visual-editor/customize-bootstrap-4-themes/](https://pinegrow.com/docs/bootstrap-visual-editor/customize-bootstrap-4-themes/)
 
-This documentation is also available as a [Youtube video](https://www.youtube.com/watch?v=x4ciqMHQIKs) if you prefer to watch the action.
+This documentation is also available as a Youtube video if you prefer to watch the action.
+
+[![Watch the Video on Youtube](https://st2demo.pinegrow.com/wp-content/uploads/2018/07/how-to-easily-customize-Bootstrap-4-with-Pinegrow-Web-Editor.jpg)](https://www.youtube.com/watch?v=x4ciqMHQIKs "Watch the Video on Youtube")
