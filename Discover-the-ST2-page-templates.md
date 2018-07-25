@@ -12,3 +12,5 @@ See the demo: [https://st2demo.pinegrow.com/elementor-page-builder-full-canvas/]
 **ST2 Page WooCommerce**: A specific page template that you can use on WooCommerce pages, if you don't want sidebars on a particular page or if you want a specific design.
 See the demo: [https://st2demo.pinegrow.com/cart/](https://st2demo.pinegrow.com/cart/)
 
+See also: [Editing Template Parts](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/Editing-WordPress-template-parts)
+
