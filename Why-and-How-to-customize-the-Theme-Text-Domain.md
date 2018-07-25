@@ -22,5 +22,8 @@ A search on the string 'st2' in product-searchform.php from WooCommerce:
 - comments.php
 - searchform.php
 
+**IMPORTANT**: Not all st2 strings are related to the TEXT DOMAIN and **Function names** are **ALSO prefixed** with the **st2** TEXT DOMAIN (for example st2_FunctionName). It's not mandatory (but it's more professional) and it's up to you to customize also the function names.
+
+
 [Read more](https://codex.wordpress.org/I18n_for_WordPress_Developers) about WordPress internationalization.
 
