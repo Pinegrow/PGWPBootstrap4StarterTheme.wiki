@@ -2,7 +2,7 @@
 
 No. The WordPress Starter Theme 2 is not an update of the previous version (1.2) but a totally new version.
 
-By essence, if you work with our Starter Themes, any customized project (created with version 1 or 2) is a totally unique project by itself and the result is not the Starter Theme anymore: 
+By essence, if you work with our Starter Themes (version 1 or 2), any customized project is a totally unique project by itself and the result is not really the Starter Theme anymore: 
 * Default templates can be highly modified
 * New templates can be added
 * And a lot more tweaks can be done to fit your needs and likings
