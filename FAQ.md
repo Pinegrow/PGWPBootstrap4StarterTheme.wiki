@@ -44,7 +44,7 @@ The ST2 being a free software, we’re unable to provide extensive support or st
 
 However, we take good note of all the questions/use case we receive at our [Support Email](https://pinegrow.com/contact-us/) and depending on the frequency of similar requests, we may publish specific tutorials on the [project Wiki](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki) in the near future.
 
-## The ST2 being an open-source project, can I contribute to the code and provide fixes and features?
+## The ST2 being an open-source project, can I contribute to the code and provide fixes and/or features?
 
 Absolutely!! We are currently in the process of defining/writing the contribution guidelines.
 
