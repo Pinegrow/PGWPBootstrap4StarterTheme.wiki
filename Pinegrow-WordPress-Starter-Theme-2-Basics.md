@@ -45,7 +45,8 @@ Now that your local WordPress instance is installed and properly configured, it'
 
 ## Configure and test the ST2
 It is now time to configure and test the ST2 to fully understand the default behavior.
-Note: This behavior may of course be modified or altered by you in the future.
+
+> Note: This behavior may of course be modified or altered by you in the future.
 
 - From the Dashboard of the local WordPress instance, activate the ST2. (Appearance>Themes>Activate button)
 - Click on the Customize button so you can start to play with some cool settings:
