@@ -16,7 +16,7 @@
 
 [Why and How-To customize the Theme Text Domain?](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/Why-and-How-to-customize-the-Theme-Text-Domain)
 
-Understanding how to create/edit WordPress template parts
+[Understanding how to create/edit WordPress template parts](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/Understanding-how-to-create-or-edit-WordPress-template-parts)
 
 [How-To translate the ST2?](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/How-to-translate-the-ST2%3F)
 
