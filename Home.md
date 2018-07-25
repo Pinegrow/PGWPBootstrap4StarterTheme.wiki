@@ -23,6 +23,7 @@ We invite you to **transform the layout** of the default templates, **add new on
 - [Contact Form 7 integration details](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/Contact-Form-7-integration-details)
 - Why and How-to customize the Theme Text Domain (theme slug)
 - Understanding how to create/edit WordPress template parts
+- How-to translate the ST2?
 - More to come soon.
 
 
