@@ -42,6 +42,6 @@ The WordPress Starter Theme **2** is distributed under the terms of the [GNU GPL
 
 The ST2 being a free software, we’re unable to provide extensive support or step by step / custom instructions / guides about HTML and CSS, Bootstrap & and extended custom functionalities related to WordPress.
 
-However, we take good note of all the questions/use case we receive at our [Support Email](https://pinegrow.com/contact-us/) and depending on the frequency of similar requests, we may publish specific tutorials on the project Wiki in the near future.
+However, we take good note of all the questions/use case we receive at our [Support Email](https://pinegrow.com/contact-us/) and depending on the frequency of similar requests, we may publish specific tutorials on the [project Wiki](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki) in the near future.
 
 
