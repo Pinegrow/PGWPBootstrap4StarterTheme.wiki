@@ -23,7 +23,7 @@ We invite you to **transform the layout** of the default templates, **add new on
 ## Table of Content
 
 - [Pinegrow WordPress Starter Theme 2 Basics](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/Pinegrow-WordPress-Starter-Theme-2-Basics)
-- [Discover the ST2 page templates](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/Discover-the-ST2-page-templates)
+- [Discover the ST2 templates](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/Discover-the-ST2-templates)
 - [How-to use SASS to customize Bootstrap 4 within the ST2](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/How-to-use-SASS-to-customize-Bootstrap-4-within-the-ST2)
 - [How to add CSS styles to customize the ST2?](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/How-to-add-CSS-styles-to-customize-the-ST2)
 - [How-to Easily Hide Widget Title with the ST2](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/How-to-Easily-Hide-Widget-Title-with-the-ST2)
