@@ -69,4 +69,4 @@ However, we take good note of all the questions/use case we receive at our [Supp
 
 ## The ST2 being an open-source project, can I contribute to the code and provide fixes and/or features?
 
-Absolutely!! We are currently in the process of defining/writing the contribution guidelines.
+Absolutely!! See our [Contribution Guidelines](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/blob/master/CONTRIBUTING.md), [Code of conduct](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/blob/master/CODE-OF-CONDUCT.md) and [Issue Template](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/blob/master/ISSUE_TEMPLATE.md).
