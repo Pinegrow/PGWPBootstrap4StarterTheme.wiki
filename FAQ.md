@@ -51,6 +51,12 @@ During the theme export, **these settings end up in the functions.php** file.
 
 You can read our [documentation](docsbeta.pinegrow.com/why-and-how-to-create-a-settings-page/) about the Theme Settings page. (note: the documentation is created with Pinegrow 2.x but the process is EXACTLY the same with Pinegrow 4).
 
+## From the WordPress customizer, all widgets are visible even if I use the Widget Logic plugin to define specific display conditions. Why?
+
+From the WordPress customizer, all widgets are visible but the ones that should be hidden (per custom logic) are semi-transparent. This is done this way to better understand what widgets are in-use.
+
+See Widget Logic [support forum](https://wordpress.org/support/topic/logic-not-working-in-customizer/).
+
 ## Can I sell a theme created with the ST2?
 
 The WordPress Starter Theme **2** is distributed under the terms of the [GNU GPL version 2](http://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html) so the answer is a **big YES**, as long as you follow the GNU GPL version 2 [license terms](http://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html).
