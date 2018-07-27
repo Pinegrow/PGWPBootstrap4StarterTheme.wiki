@@ -36,3 +36,7 @@ These templates are directly forked from the [UnderStrap project](https://github
 - [comments.php](https://developer.wordpress.org/themes/template-files-section/partial-and-miscellaneous-template-files/comments/)
 - searchform.php > The template for displaying search forms.
 - sidebar.php > Sidebar.php is required by WordPress core since version 3.0.0
+
+## Useful documentation
+
+Discover the [WordPress Template Hierarchy](https://wphierarchy.com/)
