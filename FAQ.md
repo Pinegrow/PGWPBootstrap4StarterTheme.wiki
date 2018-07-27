@@ -34,6 +34,23 @@ In the following screenshot, the left sidebar is not visible because the status 
 
 [![Some parts are not visible in the HTML templates](https://st2demo.pinegrow.com/wp-content/uploads/2018/07/FAQ_parts_not_visible_in_HTML_template.jpg)](https://st2demo.pinegrow.com/wp-content/uploads/2018/07/FAQ_parts_not_visible_in_HTML_template.jpg)
 
+
+## What is the **theme-settings.html** template?
+
+While Pinegrow WP offers a really convenient way to setup all the WordPress actions directly from your HTML templates, there comes times when a web developer needs a bit of organization in his workflow, not only because such an approach is cleaner, but also for maintenance and evolution purposes. It’s always a good idea to consider solutions that can definitely ease your job.
+
+The **theme-settings.html** page is a **configuration file** that is not part of the theme but that serve to setup all the features that are not related to one specific template but to the whole theme like:
+
+- Customizer sections
+- Custom Post types
+- And more ....
+
+During the theme export, **these settings end up in the functions.php** file.
+
+> You can decide of any presentation you want, the settings page is not public and will not be viewed in a browser. It is just meant to provide you with a way to set and maintain your global theme settings from Pinegrow.
+
+You can read our [documentation](docsbeta.pinegrow.com/why-and-how-to-create-a-settings-page/) about the Theme Settings page. (note: the documentation is created with Pinegrow 2.x but the process is EXACTLY the same with Pinegrow 4).
+
 ## Can I sell a theme created with the ST2?
 
 The WordPress Starter Theme **2** is distributed under the terms of the [GNU GPL version 2](http://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html) so the answer is a **big YES**, as long as you follow the GNU GPL version 2 [license terms](http://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html).
@@ -47,4 +64,3 @@ However, we take good note of all the questions/use case we receive at our [Supp
 ## The ST2 being an open-source project, can I contribute to the code and provide fixes and/or features?
 
 Absolutely!! We are currently in the process of defining/writing the contribution guidelines.
-
