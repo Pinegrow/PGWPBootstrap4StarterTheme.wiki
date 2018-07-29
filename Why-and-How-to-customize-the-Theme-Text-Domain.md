@@ -8,7 +8,7 @@ Because the ST2 also contain extra PHP templates, you will have to **manually tw
 
 This is done from your favorite code editor by doing a search on the **'st2'** string (this is the current **slug** of the ST2) then replace it with your own Text Domain.(the **slug** you have chosen for your theme from the WordPress Site settings)
 
-A search on the string 'st2' in product-searchform.php from WooCommerce:
+Example: A search on the string 'st2' in product-searchform.php from WooCommerce:
 
 ![Search-Replace Text Domain](https://st2demo.pinegrow.com/wp-content/uploads/2018/07/search_replace_text_domain.jpg)
 
