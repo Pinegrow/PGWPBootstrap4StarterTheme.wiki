@@ -1,4 +1,4 @@
-Like any theme created with Pinegrow, the ST2 is translation-ready and compliant to the [WordPress localization guidelines](https://codex.wordpress.org/I18n_for_WordPress_Developers).
+Like any theme created with Pinegrow, the ST2 is translation-ready and compliant with the [WordPress localization guidelines](https://codex.wordpress.org/I18n_for_WordPress_Developers).
 
 > **IMPORTANT**: Please read carefully our documentation: [Why and How-to customize the Theme Text Domain](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/wiki/Why-and-How-to-customize-the-Theme-Text-Domain) before starting any translation job.
 
