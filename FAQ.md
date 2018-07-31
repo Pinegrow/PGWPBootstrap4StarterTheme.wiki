@@ -54,7 +54,7 @@ You can read our [documentation](docsbeta.pinegrow.com/why-and-how-to-create-a-s
 
 Please see the following screenshot:
 
-![jQuery](https://st2demo.pinegrow.com/wp-content/uploads/2018/07/enqueue_jquery.jpg)
+![jQuery](https://st2demo.pinegrow.com/wp-content/uploads/2018/07/enqueue_jquery_01.jpg)
 
 * For the "local" view of the HTML files, a local version of jQuery is loaded so you can see the result of your custom scripts **BUT** it is set to **Don't export** so it's not exported.
 * For the export - because WordPress already includes a copy of jQuery - we use the smart and intended way so the WordPress jQuery is loaded​​​​​.
