@@ -21,7 +21,6 @@ However, for parts that are not meant to be customized when you design a new the
 
 > Pro-Tip: It is a good idea to use a Git to keep tracks of all your changes
 
-
 ## In Pinegrow, some important parts of the ST2 are not visible (hidden)! Why?
 
 This is mainly for "design" reasons.
@@ -50,6 +49,15 @@ During the theme export, **these settings end up in the functions.php** file.
 > You can decide of any presentation you want, the settings page is not public and will not be viewed in a browser. It is just meant to provide you with a way to set and maintain your global theme settings from Pinegrow.
 
 You can read our [documentation](docsbeta.pinegrow.com/why-and-how-to-create-a-settings-page/) about the Theme Settings page. (note: the documentation is created with Pinegrow 2.x but the process is EXACTLY the same with Pinegrow 4).
+
+## WordPress comes with jQuery, do I still have to enqueue the jQuery file manually from the master page template?
+
+Please see the following screenshot:
+
+![jQuery](https://st2demo.pinegrow.com/wp-content/uploads/2018/07/enqueue_jquery.jpg)
+
+* For the "local" view of the HTML files, a local version of jQuery is loaded so you can see the result of your custom scripts **BUT** it is set to **Don't export** so it's not exported.
+* For the export - because WordPress already includes a copy of jQuery - we use the smart and intended way so the WordPress jQuery is loaded​​​​​.
 
 ## From the WordPress customizer, all widgets are visible even if I use the Widget Logic plugin to define specific display conditions. Why?
 
