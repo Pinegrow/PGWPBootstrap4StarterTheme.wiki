@@ -59,6 +59,10 @@ Please see the following screenshot:
 * For the "local" view of the HTML files, a local version of jQuery is loaded so you can see the result of your custom scripts **BUT** it is set to **Don't export** so it's not exported.
 * For the export - because WordPress already includes a copy of jQuery - we use the smart and intended way so the WordPress jQuery is loaded​​​​​.
 
+## Where did Body Class action go?
+
+Since Pinegrow 4.6, **Body class action** is no longer required. Pinegrow auto-adds **get_body_class** on the body element.
+
 ## From the WordPress customizer, all widgets are visible even if I use the Widget Logic plugin to define specific display conditions. Why?
 
 From the WordPress customizer, all widgets are visible but the ones that should be hidden (per custom logic) are semi-transparent. This is done this way to better understand what widgets are in-use.
