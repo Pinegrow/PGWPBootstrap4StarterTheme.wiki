@@ -1,6 +1,9 @@
 ## Preliminaries
 If this is the very first time you try Pinegrow WordPress Theme builder, we advise you to watch our video course [Pine Adventures – Creating a WordPress Theme Without PHP Coding](https://pinegrow.com/docs/wordpress/courses-tutorials/creating-wordpress-themes-without-php-coding/) as well as read our document [Ten Points for Productive WordPress Development with Pinegrow](https://pinegrow.com/docs/wordpress/10-things-you-should-consider-before-starting-to-create-a-wordpress-theme-with-pinegrow-wp/).
 
+We strongly advise you to watch our video tutorial here: [Getting started with WP Starter Theme 2](https://youtu.be/UB5CR_oTEmY)
+
+
 If this is the first time you try the ST2, before taking any further action, we advise you to read the following instructions below:
 
 - Setup a [clean local WordPress instance](https://getflywheel.com/layout/local-wordpress-development-environment-guide/) on your computer.
