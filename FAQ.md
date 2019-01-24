@@ -11,7 +11,7 @@ So proceeding to an upgrade would kill most of your changes.
 
 However, for parts that are not meant to be customized when you design a new theme (like the Bootstrap source files), it is still possible to proceed to a selective fork of some very specific elements - when they are updated on the main project -.
 
-## What is the typical worflow if I decide to use the ST2?
+## What is the typical workflow if I decide to use the ST2?
 
 * From Github, grab a copy of the last version of the project
 * Start the customization
