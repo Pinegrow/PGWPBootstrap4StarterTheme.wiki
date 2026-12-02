@@ -2,7 +2,7 @@ The theme TEXT DOMAIN is a very important part of the successful localization of
 
 **IMPORTANT**: the theme TEXT DOMAIN **=** the slug you have chosen for your theme from the WordPress Site settings
 
-![ST2 Slug]( https://st2demo.pinegrow.com/wp-content/uploads/2018/07/theme_slug.jpg)
+![ST2 Slug](https://pinegrow.com/wp-content/uploads/theme_slug.jpg)
 
 Because the ST2 also contain extra PHP templates, you will have to **manually tweak a few files** to make your theme fully conform and guidelines compliant.
 
@@ -10,7 +10,7 @@ This is done from your favorite code editor by doing a search on the **'st2'** s
 
 Example: A search on the string 'st2' in product-searchform.php from WooCommerce:
 
-![Search-Replace Text Domain](https://st2demo.pinegrow.com/wp-content/uploads/2018/07/search_replace_text_domain.jpg)
+![Search-Replace Text Domain](https://pinegrow.com/wp-content/uploads/search_replace_text_domain.jpg)
 
 
 

@@ -31,7 +31,7 @@ Because Pinegrow is a visual design tool, to prevent the chaos in your HTML temp
 
 In the following screenshot, the left sidebar is not visible because the status **Hide in Pinegrow** is set.
 
-[![Some parts are not visible in the HTML templates](https://st2demo.pinegrow.com/wp-content/uploads/2018/07/FAQ_parts_not_visible_in_HTML_template.jpg)](https://st2demo.pinegrow.com/wp-content/uploads/2018/07/FAQ_parts_not_visible_in_HTML_template.jpg)
+[![Some parts are not visible in the HTML templates](https://pinegrow.com/wp-content/uploads/FAQ_parts_not_visible_in_HTML_template.jpg)](https://pinegrow.com/wp-content/uploads/FAQ_parts_not_visible_in_HTML_template.jpg)
 
 
 ## What is the **theme-settings.html** template?
@@ -54,7 +54,7 @@ You can read our [documentation](docsbeta.pinegrow.com/why-and-how-to-create-a-s
 
 Please see the following screenshot:
 
-![jQuery](https://st2demo.pinegrow.com/wp-content/uploads/2018/07/enqueue_jquery_01.jpg)
+![jQuery](https://pinegrow.com/wp-content/uploads/enqueue_jquery_01.jpg)
 
 * For the "local" view of the HTML files, a local version of jQuery is loaded so you can see the result of your custom scripts **BUT** it is set to **Don't export** so it's not exported.
 * For the export - because WordPress already includes a copy of jQuery - we use the smart and intended way so the WordPress jQuery is loaded​​​​​.

@@ -1,6 +1,6 @@
 # Pinegrow WordPress Starter Theme 2 documentation
 
-![Starter Theme 2](https://st2demo.pinegrow.com/wp-content/uploads/2018/07/screenshot.png)
+![Starter Theme 2](https://raw.githubusercontent.com/Pinegrow/PGWPBootstrap4StarterTheme/master/screenshot.png)
 
 ## Preliminaries
 

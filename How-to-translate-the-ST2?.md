@@ -6,7 +6,7 @@ If you need to create a translation in your language, we highly recommend the us
 
 Note: The application is available for Windows and Mac.
 
-![Poedit Pro](https://st2demo.pinegrow.com/wp-content/uploads/2018/07/poedit_pro.jpg)
+![Poedit Pro](https://pinegrow.com/wp-content/uploads/poedit_pro.jpg)
 
 
 

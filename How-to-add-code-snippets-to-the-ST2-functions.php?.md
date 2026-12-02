@@ -4,7 +4,7 @@ With the ST2, in order to ease the maintenance and prevent errors with the PHP c
 
 To proceed, just open **custom.php** with Pinegrow or with your favorite editor, add your code snippets "et voila!"
 
-![custom.php](https://st2demo.pinegrow.com/wp-content/uploads/2018/07/custom-php.jpg)
+![custom.php](https://pinegrow.com/wp-content/uploads/custom-php.jpg)
 
 > Note: You can analyze the current content of [custom.php](https://github.com/Pinegrow/PGWPBootstrap4StarterTheme/blob/master/inc/custom.php) and you will find plenty of useful (and commented) functions!
 
